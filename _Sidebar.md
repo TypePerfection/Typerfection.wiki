@@ -1,5 +1,0 @@
-* React Docs - https://react.dev/reference/react
-* Tailwind CSS Docs - https://tailwindcss.com/docs
-* Next.Js Docs - https://nextjs.org/docs
-* Prisma ORM Docs - https://www.prisma.io/docs/orm
-* TypeScript Docs - https://www.typescriptlang.org/docs/
