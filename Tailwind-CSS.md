@@ -35,4 +35,4 @@ Whereas an HTML file with tailwind CSS would look like this
 
 ## Behind the Scenes
 
-All tailwind does is take a library of css classes, like what profile and profilePicture are in the css file above, and renames them to "flex" or "justify-center". When you run ```npm run dev``` Tailwind looks to see which of its classes you are using and adds them to the css file you send to the client.
+All Tailwind does is take a library of css classes, like what profile and profilePicture are in the css file above, and renames them to "flex" or "justify-center". When you run ```npm run dev``` Tailwind looks to see which of its classes you are using and adds them to the css file you send to the client.
