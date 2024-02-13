@@ -22,3 +22,11 @@ CSS
    Width: 20
 }
 ```
+
+Whereas an HTML file with tailwind CSS would look like this
+```
+<div class="flex justify-center text-white">
+   <img class="fixed h-20 w-20"></img>
+   //data...
+</div>
+```
