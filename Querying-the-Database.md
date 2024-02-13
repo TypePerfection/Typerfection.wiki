@@ -8,8 +8,8 @@ We can also run some code if the promise fails, in our case that would mean the 
 
 ## The Code
 
-This is making a type for typescript that our async function will return
-feed is the name, PostProps[] is the type.
+This is making a type for typescript that our async function will return. This is like a forced struct from the C languages.
+Feed is the name, PostProps[] is the type.
 (varName: type is how we declare vars in typescript)
 ```
 type Props = {
