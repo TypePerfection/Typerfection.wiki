@@ -30,8 +30,8 @@ const data = await prisma.post.findmany({
    //Prisma query
    });
 Return {
-   Props: { data } //props is a server rendering class. This sets the props.feed to feed.
-   revalidate: { 10 } //from the query only grab 10
+   Props: { data } //props is a server rendering class. This sets the props.data to data.
+   revalidate: { 10 } //Revalidate tells the page to remake the query and update the site. The int is the amount of seconds between requests. 
 }
 
 ```
