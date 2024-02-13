@@ -1,5 +1,3 @@
-# Next.js
-
 Next.js handles the routing for our page. This has 3 parts: Middle ware, compiling, and serving. 
 
 ## Middle Ware / Authentication
@@ -10,3 +8,8 @@ To verify a user, after we login, our authenticator will give the client a speci
 
 ## Compiling
 
+When you run NPM run dev, Tailwind CSS and Typescript are compiled as well as Next.js's dependencies to create our page. Some of this is a little magic, honestly. The server also still runs in the background, and will handle things like prisma requests.
+
+## Serving
+
+Once the code has been compiled, Next.Js will prerender parts of the page for the client. This is called server rendering, and is used for things like database queries. We do not want the clients to have access to our database, because if we give them the code to do that, a bad actor could query or create or delete anything they wanted. We could just run permissions on those requests, but we might not want a user modifying data they 'own' without vetting their request first. A user should not be able to change their username to one held by another user, for instance. Other things, like ID, should never be modified or deleted, but can be read.
