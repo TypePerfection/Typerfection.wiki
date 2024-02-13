@@ -6,4 +6,4 @@ Tables are created in the prisma/schema.prisma file. Add a new model and its att
 
 Schema.prisma is just a blueprint, however. To actually generate the SQL code to run on our server, run ```npx prisma generate```. This makes a migration you can see in the migrations folder. To run the migration/SQL code on the server, run ```prisma migrate dev```.
 
-To query the db, see #link
+To query the DB, see [Querying the Database](https://github.com/TypePerfection/Typerfection/wiki/Querying-the-Database)
