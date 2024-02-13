@@ -9,7 +9,7 @@ To verify a user, after we login, our authenticator will give the client a speci
 
 ## Compiling
 
-When you run NPM run dev, Tailwind CSS and Typescript are compiled as well as Next.js's dependencies to create our page. Some of this is a little magic, honestly. The server also still runs in the background, and will handle things like prisma requests.
+When you run NPM run dev, Tailwind CSS and Typescript are compiled as well as Next.js's dependencies to create our page. This is initialized by package.json. The code for those apps is stored in the node_modules folder. ```npm install``` is how you can grab the most recent version of dependency libs. The server also still runs in the background, and will handle things like prisma requests.
 
 ## Serving
 
