@@ -10,12 +10,21 @@ export const getStaticProps: GetStaticProps = async () => {
 //Below is the query with prisma
 //We tell it to await a response from the primsa class
 //We need to import the prisma client for this to work. That will be in the header
+
 const data = await prisma.post.findmany({
    //Prisma query
    });
 Return {
-   Props: { feed } //this is a next.js thing for server rendering
+   Props: { feed } //props is a server rendering class. This sets the props.feed to feed.
    revalidate: { 10 } //from the query only grab 10
 }
 
+```
+We need to tell the page that it has props and what types they are
+feed is the name, PostProps[] is the type.
+(Name: type is typescript)
+```
+type Props = {
+   feed: PostProps[]
+}
 ```
