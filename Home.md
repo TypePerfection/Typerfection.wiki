@@ -1,4 +1,4 @@
-Documentation for our PRNTT web stack!
+Documentation for our PRNT web stack!
 
 * Prisma ORM Docs - https://www.prisma.io/docs/orm
 * React Docs - https://react.dev/reference/react
