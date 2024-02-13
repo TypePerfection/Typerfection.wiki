@@ -2,7 +2,16 @@ To increase efficiency on the page we can run functions in parallel. Javascript 
 
 Async functions run some code, with Promise we run Database calls, and when a return is made, we can run some code with that return value. Our code will use Next.js GetServerSideProps. This tells the server to get the return value of the function before prerendering the page for the client.
 
-The Code will be structured as such
+This is making a type for typescript that our async function will return
+feed is the name, PostProps[] is the type.
+(varName: type is how we declare vars in typescript)
+```
+type Props = {
+   data: PostProps[] //the brackets indicate this is an array 
+}
+```
+
+The async function will be as such:
 
 ```
 export const getStaticProps: GetStaticProps = async () => {
@@ -15,16 +24,24 @@ const data = await prisma.post.findmany({
    //Prisma query
    });
 Return {
-   Props: { feed } //props is a server rendering class. This sets the props.feed to feed.
+   Props: { data } //props is a server rendering class. This sets the props.feed to feed.
    revalidate: { 10 } //from the query only grab 10
 }
 
 ```
-We need to tell the page that it has props and what types they are
-feed is the name, PostProps[] is the type.
-(Name: type is typescript)
+
+Then we can finally tell that page to render with React.FC. This means React Function Component and it allows us to make a component with props. The syntax is 
+
 ```
-type Props = {
-   feed: PostProps[]
+//we are expecting an input of the type Props. We can access the value of our props with localProps
+const functName: React.FC<props> = (localProps) => { 
+return(
+<div>
+{localProps.value}
+</div>
+)
 }
+
 ```
+Because we need to calculate this function, we need to declare its export after instead of making a ```export default function Name```. 
+```export default functName```
