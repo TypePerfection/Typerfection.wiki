@@ -50,4 +50,5 @@ return(
 
 ```
 Because we need to calculate this function, we need to declare its export after instead of making a ```export default function Name```. 
-```export default functName```
+
+Instead we will run ```export default functName``` at the end of our file to tell Next.js to render using the HTML from functName's return.
