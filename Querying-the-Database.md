@@ -14,7 +14,7 @@ const data = await prisma.post.findmany({
    //Prisma query
    });
 Return {
-   Props: { feed }
+   Props: { feed } //this is a next.js thing for server rendering
    revalidate: { 10 } //from the query only grab 10
 }
 
