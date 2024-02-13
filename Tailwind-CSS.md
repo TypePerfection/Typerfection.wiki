@@ -1,5 +1,7 @@
 Tailwind CSS is a CSS library of premade templates for our project. 
 
+## Differences with stock HTML
+
 A typical html/css file might look like this
 
 HTML
@@ -30,5 +32,7 @@ Whereas an HTML file with tailwind CSS would look like this
    //data...
 </div>
 ```
+
+## Behind the Scenes
 
 All tailwind does is take a library of css classes, like what profile and profilePicture are in the css file above, and renames them to "flex" or "justify-center". When you run ```npm run dev``` Tailwind looks to see which of its classes you are using and adds them to the css file you send to the client.
