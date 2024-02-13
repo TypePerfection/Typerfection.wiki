@@ -42,11 +42,11 @@ Then we can finally tell that page to render with React.FC. This means React Fun
 ```
 //we are expecting an input of the type Props. We can access the value of our props with localProps
 const functName: React.FC<props> = (localProps) => { 
-return(
-<div>
-{localProps.value}
-</div>
-)
+   return(
+      <div>
+         {localProps.value}
+      </div>
+   )
 }
 
 ```
