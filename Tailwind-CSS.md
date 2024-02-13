@@ -6,7 +6,7 @@ HTML
 <div class="profile">
    <img class="profilePicture"></img>
    //data...
-</div>`
+</div>```
 CSS
 ```
 .profile {
@@ -19,4 +19,4 @@ CSS
    Height: 20
    Width: 20
 }
-`
+```
