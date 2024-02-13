@@ -3,4 +3,3 @@
 * Next.Js Docs - https://nextjs.org/docs
 * Prisma ORM Docs - https://www.prisma.io/docs/orm
 * TypeScript Docs - https://www.typescriptlang.org/docs/
-* Nearest Mental health institution - https://maps.app.goo.gl/RxEJz1AF7hWRJavM7
