@@ -22,16 +22,17 @@ The async function will be as such:
 ```
 export const getStaticProps: GetStaticProps = async () => {
 
-//Below is the query with prisma
-//We tell it to await a response from the primsa class
-//We need to import the prisma client for this to work. That will be in the header
+   //Below is the query with prisma
+   //We tell it to await a response from the primsa class
+   //We need to import the prisma client for this to work. That will be in the header
 
-const data = await prisma.post.findmany({
-   //Prisma query
-   });
-Return {
-   Props: { data } //props is a server rendering class. This sets the props.data to data.
-   revalidate: { 10 } //Revalidate tells the page to remake the query and update the site. The int is the amount of seconds between requests. 
+   const data = await prisma.post.findmany({
+      //Prisma query
+      });
+   Return {
+      Props: { data } //props is a server rendering class. This sets the props.data to data.
+      revalidate: { 10 } //Revalidate tells the page to remake the query and update the site. The int is the amount of seconds between requests. 
+   }
 }
 
 ```
