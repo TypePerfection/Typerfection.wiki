@@ -1,6 +1,12 @@
 To increase efficiency on the page we can run functions in parallel. Javascript runs a single thread for most functions, but we can assign a function to run in the background. These functions are called Async functions. Async functions deal with JS's Promise API. Promises have 3 main states, waiting, success and fail.
 
-Async functions run some code, with Promise we run Database calls, and when a return is made, we can run some code with that return value. Our code will use Next.js GetServerSideProps. This tells the server to get the return value of the function before prerendering the page for the client.
+## Async Functions / Promise
+
+Async functions run some code, with Promise we run Database calls, and when a return is made, we can run some code with that return value. This is the success state. Our code will use Next.js GetServerSideProps. This tells the server to get the return value of the function before prerendering the page for the client.
+
+We can also run some code if the promise fails, in our case that would mean the db could not be connected to. My test with posts does not have this function right now. We could tell our site to display a "server not found" message if this happens. We can also do the same in the waiting state. We could tell the site to display a spinner or icon showing that the server is processing the user's request.
+
+## The Code
 
 This is making a type for typescript that our async function will return
 feed is the name, PostProps[] is the type.
